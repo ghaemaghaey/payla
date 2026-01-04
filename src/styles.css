@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+@font-face {
+  font-family: 'AnjomanRegular';
+  src: url('/src/fonts/AnjomanMaxFN-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AnjomanMedium';
+  src: url('/src/fonts/AnjomanMaxFN-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AnjomanBold';
+  src: url('/src/fonts/AnjomanMaxFN-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+.font-anjoman {
+  font-family: 'AnjomanRegular';
+}
+
+.font-anjoman-medium {
+  font-family: 'AnjomanMedium';
+}
+
+.font-anjoman-bold {
+  font-family: 'AnjomanBold';
+}
+body {
+  @apply bg-purple;
+}
+@theme {
+  --color-purple: #110d26;
+  --color-brightpurple: #5641be;
+}
+input::placeholder {
+  font-family: AnjomanMedium;
+}
+input {
+  font-family: AnjomanMedium;
+}
